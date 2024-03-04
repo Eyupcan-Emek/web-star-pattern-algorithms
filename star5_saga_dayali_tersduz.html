@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="button" id="btn" value="yildiz bas" onclick="star()">
+    <input type="text" id="sayi" placeholder="Değer girin.">
+    <p id="sonuc"></p>
+    <script>
+        function star() {
+            var i, j;
+            var sayi = document.getElementById("sayi").value;
+            document.getElementById("sonuc").innerHTML += "</br>";
+            for (i = 0; i < sayi; i++) {
+                for (j = 0; j < sayi; j++) {
+                    if (j < i) {
+                        document.getElementById("sonuc").innerHTML += "&nbsp;&nbsp;";
+                    }
+                    else {
+                        document.getElementById("sonuc").innerHTML += "*";
+                    }
+                }
+                document.getElementById("sonuc").innerHTML += "</br>";
+            }
+            for (i = 0; i < sayi; i++) {
+                for (j = 0; j < sayi; j++) {
+                    if (j > (sayi-i-2)) {
+                        document.getElementById("sonuc").innerHTML += "*";
+
+                    }
+                    else {
+                        document.getElementById("sonuc").innerHTML += "&nbsp;&nbsp;";
+                    }
+                }
+                document.getElementById("sonuc").innerHTML += "</br>";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

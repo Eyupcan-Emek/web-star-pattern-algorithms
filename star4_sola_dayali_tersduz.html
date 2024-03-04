@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş ekranı</title>
+</head>
+<body>
+    <input type="text" id="sayi" placeholder="Sayı giriniz.">
+    <input type="button" id="btn" value="Yıldız bas" onclick="star()">
+    <p id="sonuc">sonuc:</p>
+    <script>
+        function star() {
+            var i, j;
+            var sayi = document.getElementById("sayi").value;
+            document.getElementById("sonuc").innerHTML += "</br>";
+            var deger=sayi;
+            var sayi1=sayi*2;
+            x=0;
+            for(i=0;i<sayi;i++){
+                for(j=sayi1;j>0;j--){
+                    if((j<7+x)&&i>0){
+                        document.getElementById("sonuc").innerHTML+="+";
+                        //j=j-1;
+                        console.log("i = "+i+"   j = "+j+"    + basan");
+                    }
+                    else{
+                        console.log("i = "+i+"   j = "+j+"     * basan");
+                        document.getElementById("sonuc").innerHTML+="*";    
+                    }
+                }
+                x=x+1;
+                document.getElementById("sonuc").innerHTML+="</br>";
+            }
+            /*
+            for(i=0;i<sayi;i++){
+                for(j=0;j<=i;j++){
+                    document.getElementById("sonuc").innerHTML+="*";
+                }
+                document.getElementById("sonuc").innerHTML+="</br>";
+            }
+            */
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>icidoluyildizbasma</title>
+</head>
+<body>
+
+<h2>Yildiz bas</h2>
+
+<label >Sayı gir:</label>
+<input type="number" id="sonuc" name="sonuc" min="1" max="100">
+<button onclick="Yildizbas()">bas</button>
+
+<p id="yildizdizi"></p>
+
+<script>
+function Yildizbas() {
+  var sonuc = document.getElementById("sonuc").value;
+  var yildizdizi = "";
+  
+  
+  for (var i = 1; i <= sonuc; i++) {
+    for (var j = 1; j <= sonuc - i; j++) {
+      yildizdizi += "*";
+    }
+    for (var k = 1; k <= 2 * i - 1; k++) {
+      yildizdizi += "+";
+    }
+    yildizdizi += "<br>";
+  }
+
+  
+  for (var i = sonuc - 1; i >= 1; i--) {
+    for (var j = 1; j <= sonuc - i; j++) {
+      yildizdizi += "*";
+    }
+    for (var k = 1; k <= 2 * i - 1; k++) {
+      yildizdizi += "+";
+    }
+    yildizdizi += "<br>";
+  }
+  
+  document.getElementById("yildizdizi").innerHTML = yildizdizi;
+}
+</script>
+
+</body>
+</html>

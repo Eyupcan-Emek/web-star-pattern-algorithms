@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortalama Derece Hesaplama</title>
+</head>
+<body>
+    <h1>Ortalama Derece Hesaplama</h1>
+    
+    <label for="sayi1">1. Sayı:</label>
+    <input type="number" id="sayi1">
+    <br>
+    
+    <label for="sayi2">2. Sayı:</label>
+    <input type="number" id="sayi2">
+    <br>
+    
+    <label for="sayi3">3. Sayı:</label>
+    <input type="number" id="sayi3">
+    <br>
+    
+    <label for="sayi4">4. Sayı:</label>
+    <input type="number" id="sayi4">
+    <br>
+    
+    <button onclick="hesapla()">Ortalama Dereceyi Hesapla</button>
+    
+    <p id="sonuc"></p>
+    <script>
+        function ortalamaDerecesi(sayi1, sayi2, sayi3, sayi4) {
+    ortalama = (sayi1 + sayi2 + sayi3 + sayi4) / 4;
+
+    if (ortalama >= 0 && ortalama < 50) {
+        return 1;
+    } else if (ortalama >= 50 && ortalama < 60) {
+        return 2;
+    } else if (ortalama >= 60 && ortalama < 70) {
+        return 3;
+    } else if (ortalama >= 70 && ortalama < 85) {
+        return 4;
+    } else if (ortalama >= 85 && ortalama <= 100) {
+        return 5;
+    } else {
+        return "Geçersiz girişler";
+    }
+}
+
+function hesapla() {
+     sayi1 = parseFloat(document.getElementById("sayi1").value);
+     sayi2 = parseFloat(document.getElementById("sayi2").value);
+     sayi3 = parseFloat(document.getElementById("sayi3").value);
+     sayi4 = parseFloat(document.getElementById("sayi4").value);
+     sonuc = ortalamaDerecesi(sayi1, sayi2, sayi3, sayi4);
+
+    document.getElementById("sonuc").innerText = "Ortalama derecesi: " + sonuc;
+}
+    </script>
+</body>
+</html>

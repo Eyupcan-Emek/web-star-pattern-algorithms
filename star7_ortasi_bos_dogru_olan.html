@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A25</title>
+</head>
+<body>
+    <h2>Yildiz bas</h2>
+    <label>Sayı gir:</label>
+    <input type="number" id="sayiyildiz">
+    <button onclick="Yildizbas()">bas</button>
+    <p id="yildizdizi"></p>
+    <script>
+        function Yildizbas() {
+            var sayiyildiz = document.getElementById("sayiyildiz").value;
+            if (sayiyildiz % 2 == 0) {
+                var z = sayiyildiz / 2;
+                var x = 1;
+            }
+            else {
+                var z = (sayiyildiz / 2) + 1;
+                var x = 2;
+            }
+            for (var i = sayiyildiz; i >= 1; i--) {
+                for (var j = 1; j <= sayiyildiz; j++) {
+                    if (j <= i || j > sayiyildiz - i) {
+                        if (i <= z) {
+                            yildizdizi += "*";
+                        }else {
+                            yildizdizi = "";
+                        }
+                    }else {
+                        yildizdizi += "&nbsp;&nbsp;";
+                    }
+                }
+                yildizdizi += "<br>";
+            }
+            for (var i = x; i <= sayiyildiz; i++) {
+                for (var j = 1; j <= sayiyildiz; j++) {
+                    if (j <= i || j > sayiyildiz - i) {
+                        if (i <= z) {
+                            yildizdizi += "*";
+                        }
+                    }else {
+                        yildizdizi += "&nbsp;&nbsp;";
+                    }
+                }
+                yildizdizi += "<br>";
+            }
+            document.getElementById("yildizdizi").innerHTML = yildizdizi;
+        }
+    </script>
+</body>
+</html>

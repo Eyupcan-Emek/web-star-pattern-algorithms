@@ -1,0 +1,29 @@
+<html>
+
+<head>
+    <title>star</title>
+</head>
+
+<body>
+    <input type="text" id="sayi">
+    <input type="button" onClick="star()">
+    <p id="sonuc"></p>
+    <script>
+        function star(){
+            var sayi = document.getElementById("sayi").value;
+            for(i=0;i<sayi;i++){
+                for(j=sayi;j<i;j++){
+                    document.getElementById("sonuc").innerHTML+="*";
+                }
+                document.getElementById("sonuc").innerHTML+="</br>";
+            }
+        for(i=0;i<10;i++){
+            for(j=0;j<10;j++){
+                document.getElementById("sonuc").innerHTML+="*";
+            }
+            document.getElementById("sonuc").innerHTML+="</br>";
+        }    }
+    </script>
+</body>
+
+</html>

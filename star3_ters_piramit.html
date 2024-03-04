@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="sayi" placeholder="sayi giriniz:">
+    <input type="button" onclick="star()">
+    <p id="sonuc"></p>
+    <script>
+        function star(){
+            var sayi=document.getElementById("sayi").value;
+            for(i=0;i<sayi;i++){
+                for(j=sayi;j>i;j--){
+                        document.getElementById("sonuc").innerHTML+="*";    
+                }
+                document.getElementById("sonuc").innerHTML+="</br>";
+            }
+        }
+    </script>
+</body>
+</html>
